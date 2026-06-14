@@ -16,12 +16,11 @@ pushed onto a history stack, so any operation can be undone, redone, or reset.
 
 ▶ **[Watch the 5-minute video walkthrough](https://youtu.be/DVKbkJ-hrOg)**
 
-<!-- Screenshots: drop PNGs into the screenshots/ folder with these names to populate the gallery. -->
-| Data Health check | Interactive wrangling |
+| Grouped summary statistics | Data preview & filtering |
 | :---: | :---: |
-| ![Data health dashboard](screenshots/health.png) | ![Data preview and filtering](screenshots/preview.png) |
+| ![Summary tab](screenshots/summary.png) | ![Data preview tab](screenshots/preview.png) |
 | **Built-in visualizations** | **Outlier analysis** |
-| ![Visualization tab](screenshots/visualize.png) | ![Outlier analysis](screenshots/outliers.png) |
+| ![Visualization tab](screenshots/visualize.png) | ![Outlier analysis tab](screenshots/outliers.png) |
 
 ## Features
 
