@@ -107,7 +107,7 @@ ui <- fluidPage(
   titlePanel(
     div(
       "Data Wrangling Studio",
-      tags$small(" - STAT 440 Final Project_Ruijie Ma", style = "color: #7f8c8d;")
+      tags$small(" — Interactive Data Cleaning & Visualization", style = "color: #7f8c8d;")
     )
   ),
   
